@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Customer Churn Lab | Product Analytics Case Study</title>
+    <meta name="description" content="Product analytics case study using IBM Telco Customer Churn data to identify retention segments and churn drivers.">
+    <meta name="theme-color" content="#f7f8ff">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Product analytics case study</p>
+          <h1>Customer Churn Lab</h1>
+          <p class="lede">
+            A retention analysis for a fictional telecom product team: identify where churn is concentrated,
+            which customer groups need attention, and what experiments should be prioritized.
+          </p>
+        </div>
+        <aside class="snapshot">
+          <span>Dataset</span>
+          <strong>7,032 customers</strong>
+          <small>IBM Telco Customer Churn sample</small>
+        </aside>
+      </section>
+
+      <section class="north-star">
+        <div>
+          <span>Churn rate</span>
+          <strong>26.6%</strong>
+          <p>1,869 customers churned in the sample.</p>
+        </div>
+        <div>
+          <span>Revenue at risk</span>
+          <strong>$139K/mo</strong>
+          <p>Monthly charges from churned customers.</p>
+        </div>
+        <div>
+          <span>New customer churn</span>
+          <strong>53.3%</strong>
+          <p>Customers with tenure of six months or less.</p>
+        </div>
+        <div>
+          <span>Month-to-month churn</span>
+          <strong>42.7%</strong>
+          <p>Contract type with the clearest retention risk.</p>
+        </div>
+      </section>
+
+      <section class="story-block">
+        <p class="eyebrow">Product question</p>
+        <h2>Which customers should retention teams focus on first?</h2>
+        <p>
+          The highest churn is not spread evenly across the base. It clusters around short-tenure customers,
+          month-to-month contracts, fiber service, electronic check payments, and higher monthly charges.
+          The case study treats churn as a product and lifecycle problem, not only a prediction problem.
+        </p>
+      </section>
+
+      <section class="chart-grid">
+        <article>
+          <img src="assets/churn_by_contract.svg" alt="Churn rate by contract type">
+          <p>Contract structure is the strongest product signal. Month-to-month customers churn far more often than one-year or two-year customers.</p>
+        </article>
+        <article>
+          <img src="assets/churn_by_tenure.svg" alt="Churn rate by customer tenure">
+          <p>Early lifecycle churn is severe: customers in the first six months churn at 53.3%.</p>
+        </article>
+        <article>
+          <img src="assets/churn_by_payment.svg" alt="Churn rate by payment method">
+          <p>Electronic check customers show the highest churn rate and the largest revenue-at-risk concentration.</p>
+        </article>
+      </section>
+
+      <section class="segments">
+        <div class="section-copy">
+          <p class="eyebrow">Retention priorities</p>
+          <h2>Three segments deserve immediate product attention.</h2>
+          <p>
+            The top priority segments combine high churn rate with meaningful customer volume or revenue at risk.
+            These are better targets for product experiments than broad retention campaigns.
+          </p>
+        </div>
+        <img src="assets/priority_segments.svg" alt="Top three retention priority segments">
+      </section>
+
+      <section class="experiment-grid">
+        <div class="section-copy">
+          <p class="eyebrow">Experiment backlog</p>
+          <h2>Recommended retention tests</h2>
+        </div>
+        <article>
+          <span>01</span>
+          <h3>First 90-day onboarding save path</h3>
+          <p>Target new customers with guided setup, service education, and proactive issue checks before the first renewal decision.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Month-to-month conversion offer</h3>
+          <p>Test a small loyalty incentive for month-to-month fiber customers to move into an annual plan.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Support gap intervention</h3>
+          <p>Offer tech-support trial messaging to high-charge customers without support coverage.</p>
+        </article>
+      </section>
+
+      <section class="takeaway">
+        <p class="eyebrow">Case study takeaway</p>
+        <h2>Retention should start with lifecycle and contract design.</h2>
+        <p>
+          The analysis points to a focused strategy: reduce early churn, move vulnerable month-to-month customers
+          toward longer commitments, and treat high-charge fiber customers as a priority segment. This is a product
+          analytics case study because the output is an experiment plan, not just a churn chart.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

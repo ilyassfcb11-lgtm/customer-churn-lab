@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500">
+<rect width="100%" height="100%" rx="22" fill="#fbfbff"/>
+<text x="34" y="44" font-family="Arial" font-size="24" font-weight="800" fill="#171b2a">Retention Priority Segments</text>
+<rect x="50" y="86" width="240" height="330" rx="20" fill="#ffffff" stroke="#d9def7"/>
+<text x="72" y="128" font-family="Arial" font-size="15" font-weight="800" fill="#6b7280">Priority 1</text>
+<text x="72" y="166" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">Month-to-month</text>
+<text x="72" y="196" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">Fiber optic</text>
+<text x="72" y="226" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">$35-70</text>
+<text x="72" y="285" font-family="Arial" font-size="42" font-weight="900" fill="#3657ff">63.1%</text>
+<text x="72" y="318" font-family="Arial" font-size="15" font-weight="700" fill="#6b7280">churn rate</text>
+<text x="72" y="362" font-family="Arial" font-size="16" font-weight="800" fill="#171b2a">111 customers</text>
+<text x="72" y="390" font-family="Arial" font-size="16" font-weight="800" fill="#171b2a">$4,864/mo at risk</text>
+<rect x="330" y="86" width="240" height="330" rx="20" fill="#ffffff" stroke="#d9def7"/>
+<text x="352" y="128" font-family="Arial" font-size="15" font-weight="800" fill="#6b7280">Priority 2</text>
+<text x="352" y="166" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">Month-to-month</text>
+<text x="352" y="196" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">Fiber optic</text>
+<text x="352" y="226" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">$70-95</text>
+<text x="352" y="285" font-family="Arial" font-size="42" font-weight="900" fill="#3657ff">54.2%</text>
+<text x="352" y="318" font-family="Arial" font-size="15" font-weight="700" fill="#6b7280">churn rate</text>
+<text x="352" y="362" font-family="Arial" font-size="16" font-weight="800" fill="#171b2a">1,446 customers</text>
+<text x="352" y="390" font-family="Arial" font-size="16" font-weight="800" fill="#171b2a">$64,544/mo at risk</text>
+<rect x="610" y="86" width="240" height="330" rx="20" fill="#ffffff" stroke="#d9def7"/>
+<text x="632" y="128" font-family="Arial" font-size="15" font-weight="800" fill="#6b7280">Priority 3</text>
+<text x="632" y="166" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">Month-to-month</text>
+<text x="632" y="196" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">Fiber optic</text>
+<text x="632" y="226" font-family="Arial" font-size="20" font-weight="800" fill="#171b2a">$95+</text>
+<text x="632" y="285" font-family="Arial" font-size="42" font-weight="900" fill="#3657ff">53.9%</text>
+<text x="632" y="318" font-family="Arial" font-size="15" font-weight="700" fill="#6b7280">churn rate</text>
+<text x="632" y="362" font-family="Arial" font-size="16" font-weight="800" fill="#171b2a">571 customers</text>
+<text x="632" y="390" font-family="Arial" font-size="16" font-weight="800" fill="#171b2a">$31,073/mo at risk</text>
+</svg>

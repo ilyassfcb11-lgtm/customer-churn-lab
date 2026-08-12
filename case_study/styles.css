@@ -1,0 +1,279 @@
+:root {
+  --bg: #f7f8ff;
+  --ink: #171b2a;
+  --muted: #626b80;
+  --line: #dce1f5;
+  --panel: #ffffff;
+  --blue: #3657ff;
+  --teal: #00a98f;
+  --coral: #ec6a5e;
+  --lime: #d7ff62;
+  --shadow: 0 22px 46px rgba(40, 55, 126, 0.11);
+  --radius: 8px;
+  --max: 1160px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top right, rgba(54, 87, 255, 0.15), transparent 32rem),
+    linear-gradient(180deg, #ffffff 0, var(--bg) 46rem);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+main {
+  width: min(100% - 34px, var(--max));
+  margin: 0 auto;
+  padding: 38px 0 58px;
+}
+
+.hero,
+.story-block,
+.chart-grid article,
+.segments,
+.experiment-grid article,
+.takeaway,
+.north-star > div {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 32px;
+  align-items: start;
+  padding: 48px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--blue);
+  font-size: 0.78rem;
+  font-weight: 950;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.04;
+}
+
+h1 {
+  max-width: 760px;
+  font-size: clamp(3.5rem, 8vw, 7rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 4.25rem);
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+.lede,
+.story-block p:not(.eyebrow),
+.section-copy p,
+.takeaway p,
+.chart-grid p,
+.experiment-grid p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.lede {
+  max-width: 720px;
+  margin: 22px 0 0;
+  font-size: 1.12rem;
+}
+
+.snapshot {
+  padding: 22px;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #fff;
+}
+
+.snapshot span,
+.north-star span,
+.experiment-grid span {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 950;
+  text-transform: uppercase;
+}
+
+.snapshot strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.7rem;
+}
+
+.snapshot small {
+  display: block;
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.north-star {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.north-star > div {
+  min-height: 172px;
+  padding: 22px;
+}
+
+.north-star strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.north-star p {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-weight: 650;
+}
+
+.story-block,
+.segments,
+.takeaway {
+  margin-top: 18px;
+  padding: 38px;
+}
+
+.story-block p:not(.eyebrow),
+.takeaway p {
+  max-width: 850px;
+  margin: 18px 0 0;
+  font-size: 1.06rem;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.chart-grid article {
+  overflow: hidden;
+  padding: 18px;
+}
+
+.chart-grid p {
+  margin: 16px 6px 2px;
+  font-weight: 650;
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: 0.82fr 1.18fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.section-copy p {
+  margin: 16px 0 0;
+}
+
+.experiment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.experiment-grid .section-copy {
+  padding: 16px 0;
+}
+
+.experiment-grid article {
+  padding: 24px;
+}
+
+.experiment-grid span {
+  color: var(--coral);
+}
+
+.experiment-grid h3 {
+  margin-top: 16px;
+}
+
+.experiment-grid p {
+  margin: 14px 0 0;
+}
+
+.takeaway {
+  background: var(--ink);
+  color: #fff;
+}
+
+.takeaway .eyebrow {
+  color: var(--lime);
+}
+
+.takeaway p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+@media (max-width: 1020px) {
+  .hero,
+  .segments {
+    grid-template-columns: 1fr;
+  }
+
+  .north-star,
+  .chart-grid,
+  .experiment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  main {
+    width: min(100% - 24px, var(--max));
+    padding-top: 20px;
+  }
+
+  .hero,
+  .story-block,
+  .segments,
+  .takeaway {
+    padding: 24px;
+  }
+
+  .north-star,
+  .chart-grid,
+  .experiment-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "customers": 7032,
+  "churned": 1869,
+  "churn_rate": 0.26578498293515357,
+  "monthly_revenue": 455661.0,
+  "monthly_revenue_at_risk": 139130.85,
+  "avg_monthly_charge": 64.79820819112628,
+  "month_to_month_churn_rate": 0.4270967741935484,
+  "two_year_churn_rate": 0.028486646884272996,
+  "new_customer_churn_rate": 0.5333333333333333,
+  "fiber_churn_rate": 0.4189276485788114
+}

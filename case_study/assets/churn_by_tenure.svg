@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420">
+<rect width="100%" height="100%" rx="22" fill="#f7f8ff"/>
+<text x="34" y="42" font-family="Arial" font-size="24" font-weight="800" fill="#171b2a">Churn Rate by Tenure</text>
+<text x="34" y="97" font-family="Arial" font-size="16" font-weight="700" fill="#4b5563">0-6 months</text>
+<rect x="210" y="74" width="640" height="34" rx="17" fill="#e3e7fb"/>
+<rect x="210" y="74" width="640.0" height="34" rx="17" fill="#00a98f"/>
+<text x="862.0" y="97" font-family="Arial" font-size="15" font-weight="800" fill="#171b2a">53.3%</text>
+<text x="34" y="149" font-family="Arial" font-size="16" font-weight="700" fill="#4b5563">7-12 months</text>
+<rect x="210" y="126" width="640" height="34" rx="17" fill="#e3e7fb"/>
+<rect x="210" y="126" width="430.6" height="34" rx="17" fill="#00a98f"/>
+<text x="652.6382978723404" y="149" font-family="Arial" font-size="15" font-weight="800" fill="#171b2a">35.9%</text>
+<text x="34" y="201" font-family="Arial" font-size="16" font-weight="700" fill="#4b5563">13-24 months</text>
+<rect x="210" y="178" width="640" height="34" rx="17" fill="#e3e7fb"/>
+<rect x="210" y="178" width="344.5" height="34" rx="17" fill="#00a98f"/>
+<text x="566.53125" y="201" font-family="Arial" font-size="15" font-weight="800" fill="#171b2a">28.7%</text>
+<text x="34" y="253" font-family="Arial" font-size="16" font-weight="700" fill="#4b5563">25-48 months</text>
+<rect x="210" y="230" width="640" height="34" rx="17" fill="#e3e7fb"/>
+<rect x="210" y="230" width="244.7" height="34" rx="17" fill="#00a98f"/>
+<text x="466.66750313676283" y="253" font-family="Arial" font-size="15" font-weight="800" fill="#171b2a">20.4%</text>
+<text x="34" y="305" font-family="Arial" font-size="16" font-weight="700" fill="#4b5563">49+ months</text>
+<rect x="210" y="282" width="640" height="34" rx="17" fill="#e3e7fb"/>
+<rect x="210" y="282" width="114.2" height="34" rx="17" fill="#00a98f"/>
+<text x="336.1581062974542" y="305" font-family="Arial" font-size="15" font-weight="800" fill="#171b2a">9.5%</text>
+</svg>
